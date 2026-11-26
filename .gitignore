@@ -1,4 +1,9 @@
-models/ 
-S2_ML_Dataset_v2/
-S2_ML_Dataset_V4/
-samples_prepared/
+smodels_*/
+cache/
+logs/
+*.log
+*.csv
+*.zip
+.venv/
+S2_ML_Dataset_V5/
+S2_ML_Dataset_V2/
